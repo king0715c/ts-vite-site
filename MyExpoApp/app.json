@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "MyExpoApp",
-    "slug": "MyExpoApp",
+    "name": "zhitong_mobile_controller",
+    "slug": "zhitong_mobile_controller",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
